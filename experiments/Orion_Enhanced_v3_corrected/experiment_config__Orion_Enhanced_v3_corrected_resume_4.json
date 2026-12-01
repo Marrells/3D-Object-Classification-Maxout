@@ -1,0 +1,30 @@
+{
+    "experiment_name": "Orion_Enhanced_v3_corrected",
+    "dataset": "ModelNet10",
+    "network": "Orion",
+    "model_variant": "Enhanced_v3",
+    "seed": 38,
+    "optimizer": "Adam",
+    "loss": "CrossEntropy",
+    "learning_rate": 0.0001,
+    "weight_decay": 5e-05,
+    "batch_size": 128,
+    "num_workers": 8,
+    "max_epochs": 1000,
+    "early_stopping_patience": 150,
+    "min_epochs_for_early_stopping": 50,
+    "pose_plan": [
+        6,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        3,
+        12
+    ],
+    "voxnet_initialization": "g:\\My Drive\\Projects\\NNDL\\models\\parameters\\model_Enhanced_v3_VoxNet_ModelNet10_Adam_CrossEntropy_9658.pt",
+    "resume_training": true
+}
