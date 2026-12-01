@@ -28,7 +28,7 @@ The training and evaluation notebooks use voxel-grid representations of the data
 
 
 ## Repository Structure
-
+```text
 NeuralNetwork-DeepLearning/
 │
 ├── legacy/
@@ -67,7 +67,7 @@ NeuralNetwork-DeepLearning/
 │   └── inference_timing_results.csv
 │
 └── README.md
-
+```
 ## Source Code
 
 The `src/` directory contains the Python modules implementing model architectures, dataset handling and training-related utility functions.
